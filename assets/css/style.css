@@ -1,0 +1,263 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: "inter",sans-serif;
+    color: #272D38;
+}
+.container{
+    max-width: 1112px;
+}
+.navbar .navbar-brand,
+.navbar .nav-link {
+    color: #272D38;
+}
+
+.navbar .nav-link {
+    font-size: 18px;
+}
+.hero-title{
+    max-width: 540px;
+}
+.hero-text {
+    font-size: 18px;
+    line-height: 27.5px;
+    max-width: 525px;
+}
+.hero-img{
+    width: 100%;
+    max-width: 450px;
+}
+.btn-hero {
+    background-color: #8EADD5;
+    color: #fff;
+    width: 167px;
+    height: 48px;
+}
+.btn-hero:hover {
+    background-color: #7a9cc9;
+    color: #fff;
+}
+.hero-glow{
+    width:679px;
+    height:679px;
+    top:-324px;
+    left:-221px;
+    background-color: rgba(142, 173, 213, 0.24);
+    filter: blur(153px);
+}
+.logos-box {
+    max-width: 915px;
+    min-height: 86px;
+}
+.branding-section {
+    margin-top: 136px;
+}
+.branding-glow {
+    width: 679px;
+    height: 679px;
+    top: 199px;
+    left: 83.3%;
+    background-color: rgba(142, 173, 213, 0.3);
+    filter: blur(153px);
+}
+.branding-text {
+    line-height: 27.5px;
+    max-width: 392px;
+}
+.branding-img {
+    width: 100%;
+    max-width: 450px;
+    height: auto;
+}
+.section-gap {
+    margin-top: 136px;
+}
+.testi-label {
+    font-size: 16px;
+}
+.testi-title {
+    max-width: 436px;
+}
+.testi-card {
+    max-width: 345px;
+    min-height: 334px;
+    padding: 32px;
+    border-radius: 20px;
+    background-color: #F6F6F6;
+}
+.testi-avatar {
+    width: 129px;
+    height: 130px;
+    border: 1px solid rgba(222, 220, 219, 0.5);
+}
+.testi-text {
+    max-width: 281px;
+    margin-inline: auto;
+    line-height: 130%;
+}
+.testi-controls {
+    margin-top: 40px;
+}
+.testi-dots [data-bs-target] {
+    box-sizing: border-box;
+    flex: none;
+    width: 16px;
+    height: 16px;
+    margin: 0;
+    padding: 0;
+    border: 3px solid #8EADD5;
+    border-radius: 50%;
+    background-color: transparent;
+    opacity: 1;
+}
+.testi-dots .active {
+    width: 24px;
+    height: 24px;
+    background-color: #8EADD5;
+}
+.contact-box {
+    background-color: #F6F6F6;
+    border-radius: 20px;
+    min-height: 450px;
+    padding: 0 89px 0 75px;
+}
+.contact-img {
+    width: 100%;
+    max-width: 450px;
+}
+.contact-content {
+    max-width: 361px;
+}
+.contact-title {
+    font-size: 48px;
+    margin-bottom: 16px;
+    max-width: 309px !important;
+}
+.contact-text {
+    line-height: 27.5px;
+    max-width: 360px;
+    margin-bottom: 32px;
+}
+.footer {
+    background-color: #F6F6F6;
+    padding-top: 105px;
+    padding-bottom: 30px;
+}
+.footer-title {
+    font-size: 18px;
+    line-height: 27.5px;
+    margin-bottom: 30px;
+}
+.footer-text {
+    max-width: 190px;
+}
+.footer-copy {
+    margin-top: 90px;
+}
+@media (max-width: 992px) {
+    .navbar-nav {
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    }
+    .hero-text{
+        font-size: 16px;
+    }
+    .btn-hero{
+        width: 140px;
+        height: 35px;
+        font-size: 14px;
+    }
+    .hero-img{
+        max-width: 358px;
+    }
+    .trusted-text {
+        font-size: 14px;
+    }
+    .logos-box{
+        width: 100%;
+        max-width: 380px;
+        min-height: 86px;
+    }
+    .logo-spotify { width: 70px; }
+    .logo-slack { width: 60px; }
+    .logo-dropbox { width: 80px; }
+    .logo-zoom { width: 49px; }
+    .hero-glow{
+        width:449px;
+        height:449px;
+        top:-207px;
+        left:-201px;
+        background-color: rgba(142, 173, 213, 0.24);
+        filter: blur(153px);
+    }
+    .branding-section {
+        margin-top: 88px;
+    }
+    .branding-glow {
+        width: 449px;
+        height: 449px;
+        top: 544px;
+        left: 40%;
+        background-color: rgba(142, 173, 213, 0.24);
+    }
+    .branding-text {
+        font-size: 14px;
+        line-height: 26.5px;
+        max-width: 380px;
+        margin-inline: auto;
+    }
+    .branding-img {
+        max-width: 375px;
+        display: block;
+        margin-left: auto !important;
+        margin-right: auto !important;
+    }
+    
+    .branding-arrow {
+        transform: rotate(90deg);
+    }
+    .section-gap {
+    margin-top: 120px;
+    }
+    .testi-title{
+        max-width: 374px !important;
+    }
+    .testi-label {
+        font-size: 12px;
+    }
+        .contact-box {
+        min-height: 350px;
+        padding: 0 35px;
+    }
+    .contact-title {
+        font-size: 32px;
+        margin-bottom: 32px;
+    }
+    .contact-text {
+        line-height: 26.5px;
+        margin-inline: auto;
+        margin-bottom: 48px;
+    }
+    .footer {
+        padding-top: 100px;
+        padding-bottom: 12px;
+    }
+    .footer-grid {
+        gap: 72px;
+    }
+    .footer-copy {
+        margin-top: 92px;
+    }
+}
+@media (min-width:992px){
+    .align-edge-right{
+        margin-left: auto !important;
+        margin-right: 0 !important;
+}
+}
+
+
